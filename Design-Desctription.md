@@ -37,7 +37,7 @@ Panzerung
 
 
 **Sonst**:
--Raumschiff wird per PhysikBasierte Steuerung gelenkt
--Kanonen werden Mechanisch gesteuert
--
+Raumschiff wird per PhysikBasierte Steuerung gelenkt
+Kanonen werden Mechanisch gesteuert
+
 
