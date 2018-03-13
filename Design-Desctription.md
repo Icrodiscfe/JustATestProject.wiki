@@ -1,4 +1,4 @@
-**### GameDev**
+### **GameDev**
 **Mechanic**:
 3D - Side Scroller (2D Raum) - Draufsicht - Open World 
 Offline Datenverwaltung (Highscore) [Option offen für Online-Verwaltung]
